@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Reservations>
+                                        
+    
+    
+    
+    
+    
+    
+    
+    
+    <Reservation>
+                                                                                
+        
+        
+        
+        
+        
+        
+        
+        
+        <FirstName>Kondwani</FirstName>
+                                                                                
+        
+        
+        
+        
+        
+        
+        
+        
+        <LastName>Kachika</LastName>
+                                                                                
+        
+        
+        
+        
+        
+        
+        
+        
+        <NumberOfPeople>4</NumberOfPeople>
+                                                                                
+        
+        
+        
+        
+        
+        
+        
+        
+        <Time>19</Time>
+                                                                                
+        
+        
+        
+        
+        
+        
+        
+        
+        <Date>21.07.24</Date>
+                                                                            
+    
+    
+    
+    
+    
+    
+    
+    
+    </Reservation>
+                                    
+    
+    
+    
+    
+    
+    
+    
+    
+    <Reservation>
+                                                                        
+        
+        
+        
+        
+        
+        
+        
+        <FirstName>Maziko</FirstName>
+                                                                        
+        
+        
+        
+        
+        
+        
+        
+        <LastName>Kachika</LastName>
+                                                                        
+        
+        
+        
+        
+        
+        
+        
+        <NumberOfPeople>2</NumberOfPeople>
+                                                                        
+        
+        
+        
+        
+        
+        
+        
+        <Time>16</Time>
+                                                                        
+        
+        
+        
+        
+        
+        
+        
+        <Date>21.07.24</Date>
+                                                                    
+    
+    
+    
+    
+    
+    
+    
+    </Reservation>
+                                
+    
+    
+    
+    
+    
+    
+    
+    <Reservation>
+                                                                
+        
+        
+        
+        
+        
+        
+        <FirstName>Naeem</FirstName>
+                                                                
+        
+        
+        
+        
+        
+        
+        <LastName>M</LastName>
+                                                                
+        
+        
+        
+        
+        
+        
+        <NumberOfPeople>3</NumberOfPeople>
+                                                                
+        
+        
+        
+        
+        
+        
+        <Time>19</Time>
+                                                                
+        
+        
+        
+        
+        
+        
+        <Date>24.01.25</Date>
+                                                            
+    
+    
+    
+    
+    
+    
+    </Reservation>
+                            
+    
+    
+    
+    
+    
+    
+    <Reservation>
+                                                        
+        
+        
+        
+        
+        
+        <FirstName>Marissa</FirstName>
+                                                        
+        
+        
+        
+        
+        
+        <LastName>Desjardine</LastName>
+                                                        
+        
+        
+        
+        
+        
+        <NumberOfPeople>7</NumberOfPeople>
+                                                        
+        
+        
+        
+        
+        
+        <Time>18</Time>
+                                                        
+        
+        
+        
+        
+        
+        <Date>02.12.25</Date>
+                                                    
+    
+    
+    
+    
+    
+    </Reservation>
+                        
+    
+    
+    
+    
+    
+    <Reservation>
+                                                
+        
+        
+        
+        
+        <FirstName>Maziko</FirstName>
+                                                
+        
+        
+        
+        
+        <LastName>Kachika</LastName>
+                                                
+        
+        
+        
+        
+        <NumberOfPeople>2</NumberOfPeople>
+                                                
+        
+        
+        
+        
+        <Time>14</Time>
+                                                
+        
+        
+        
+        
+        <Date>26.07.25</Date>
+                                            
+    
+    
+    
+    
+    </Reservation>
+                    
+    
+    
+    
+    
+    <Reservation>
+                                        
+        
+        
+        
+        <FirstName>Me</FirstName>
+                                        
+        
+        
+        
+        <LastName>Kachika</LastName>
+                                        
+        
+        
+        
+        <NumberOfPeople>10</NumberOfPeople>
+                                        
+        
+        
+        
+        <Time>7</Time>
+                                        
+        
+        
+        
+        <Date>26.07.25</Date>
+                                    
+    
+    
+    
+    </Reservation>
+                
+    
+    
+    
+    <Reservation>
+                                
+        
+        
+        <FirstName>rr</FirstName>
+                                
+        
+        
+        <LastName>rr</LastName>
+                                
+        
+        
+        <NumberOfPeople>1</NumberOfPeople>
+                                
+        
+        
+        <Time>7</Time>
+                                
+        
+        
+        <Date>26.07.25</Date>
+                            
+    
+    
+    </Reservation>
+            
+    
+    
+    <Reservation>
+                        
+        
+        <FirstName>msms</FirstName>
+                        
+        
+        <LastName>ksks</LastName>
+                        
+        
+        <NumberOfPeople>3</NumberOfPeople>
+                        
+        
+        <Time>7</Time>
+                        
+        
+        <Date>26.07.25</Date>
+                    
+    
+    </Reservation>
+        
+    
+    <Reservation>
+                
+        <FirstName>dd</FirstName>
+                
+        <LastName>dd</LastName>
+                
+        <NumberOfPeople>1</NumberOfPeople>
+                
+        <Time>7</Time>
+                
+        <Date>26.07.25</Date>
+            
+    </Reservation>
+    
+    <Reservation>
+        <FirstName>d</FirstName>
+        <LastName>d</LastName>
+        <NumberOfPeople>2</NumberOfPeople>
+        <Time>7</Time>
+        <Date>26.07.25</Date>
+    </Reservation>
+</Reservations>
